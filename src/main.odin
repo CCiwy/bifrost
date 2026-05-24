@@ -139,6 +139,8 @@ main :: proc() {
 	ok := false
 
 	switch args[1] {
+	case "install":
+		install()
 	case "config":
 		fmt.printfln("Path to config: %s", config_path)
 	case "add":
