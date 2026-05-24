@@ -8,7 +8,8 @@ replaces the bash script that i used before. Might be extended in the future. Al
 
 I know there are solutions for this.
 
-Bifrost: is a burning bridge that reaches between Midgard (Earth) and Asgard, the realm of the gods. [https://en.wikipedia.org/wiki/Bifr%C3%B6st](from north mythology)
+Bifrost: is a burning bridge that reaches between Midgard (Earth) and Asgard, the realm of the gods.  from north mythology [Bifröst](https://en.wikipedia.org/wiki/Bifr%C3%B6st)
+
 
 ## Usage
 
